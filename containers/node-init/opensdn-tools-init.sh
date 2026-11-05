@@ -41,7 +41,7 @@ if [[ -n "${SERVER_CA_CERTFILE}" ]] && [[ -e ${SERVER_CA_CERTFILE} ]] ; then
 fi
 
 interactive_key='-i'
-[ -t 0 ] && interactive_key+='t'
+[ -t 0 ] && [ -t 1 ] && interactive_key+='t'
 
 cont_name="contrail-tools_\$(head /dev/urandom | tr -dc a-z0-9 | head -c 13)"
 
