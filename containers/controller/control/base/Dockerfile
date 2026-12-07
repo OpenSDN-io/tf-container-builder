@@ -13,7 +13,7 @@ RUN set -e ; \
     else \
         pkgs="boost169" ; \
     fi ; \
-    dnf install -y $pkgs authbind cassandra-cpp-driver ; \
+    dnf install -y $pkgs authbind cassandra-cpp-driver libzookeeper; \
     dnf clean all -y ; \
     rm -rf /var/cache/yum
 
